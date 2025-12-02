@@ -42,4 +42,4 @@ Personal records of user whatever he/she spend of money whlie traveling or other
 
 **Ranjan Singh**
 📧Email: singhranjano602@gmail.com
-🔗[linkedIn](https://www.linkedin.com/in/ranjan-singh-699735354/)
+🔗[linkedIn](https://www.linkedin.com/in/ranjan-singh-699735354?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
